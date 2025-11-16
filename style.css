@@ -1,0 +1,51 @@
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#ffeaa7;
+    font-family:Arial;
+}
+
+.box{
+    background:white;
+    width:350px;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+h2{
+    margin-bottom:15px;
+}
+
+button{
+    background:#0984e3;
+    border:none;
+    padding:10px 20px;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    margin-bottom:15px;
+}
+
+button:hover{
+    background:#0873c7;
+}
+
+#joke-box{
+    margin-top:10px;
+    font-size:18px;
+}
+
+#setup{
+    font-weight:bold;
+    margin-bottom:10px;
+}
+
+#punchline{
+    color:#2d3436;
+}
